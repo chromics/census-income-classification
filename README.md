@@ -4,6 +4,8 @@ How much does model choice matter when predicting whether annual income exceeds 
 
 On a public split of the [UCI Adult dataset](https://archive.ics.uci.edu/dataset/2/adult), CatBoost achieved **87.06% validation accuracy** and an **F1 score of 0.6971** for the higher-income class.
 
+[Read the CS303 project report (PDF)](report.pdf) for the original course experiment, feature rankings and hyperparameter analysis. The report uses the course split described below.
+
 ## Run the comparison
 
 Use Python 3.10 in a virtual environment. From the repository root, install the dependencies and download [adult.data](https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data) into a new `data/` directory.
